@@ -9,7 +9,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/corbet-foss/cgrade.git",
+    "url": "git+https://git.corbet.ch/corbet-libre/cgrade.git",
     "directory": "js/@corbet-labs/cgrade"
   },
   "type": "module",
@@ -56,9 +56,9 @@
   "engines": {
     "node": ">=20"
   },
-  "homepage": "https://github.com/corbet-foss/cgrade#readme",
+  "homepage": "https://git.corbet.ch/corbet-libre/cgrade",
   "bugs": {
-    "url": "https://github.com/corbet-foss/cgrade/issues"
+    "url": "https://git.corbet.ch/corbet-libre/cgrade/issues"
   },
   "keywords": [
     "grades",

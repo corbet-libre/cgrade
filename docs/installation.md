@@ -46,22 +46,21 @@ For an isolated CLI environment, use `pipx install cgrade==0.1.3` or
 
 The wheel contains no native extensions and is platform independent. Release
 evidence records the Python version and operating system actually exercised.
-Verified wheels and source distributions are also attached to the
-[GitHub release](https://github.com/corbet-foss/cgrade/releases/tag/v0.1.3).
 
 ## JSR
 
-The JSR package is
-[`@corbet-labs/cgrade`](https://jsr.io/@corbet-labs/cgrade@0.1.3):
+The JSR package is [`@corbet-labs/cgrade`](https://jsr.io/@corbet-labs/cgrade). The automated
+release route does not upload to JSR yet, so JSR can trail the other registries; use
+the version on its package page:
 
 ```sh
-deno add jsr:@corbet-labs/cgrade@0.1.3
+deno add jsr:@corbet-labs/cgrade
 ```
 
 ## Typst
 
-Download `cgrade-0.1.3-typst.tar.gz` from the matching GitHub release and
-extract its contents into `typst/packages/local/cgrade/0.1.3` under your
+Check out the release tag `v0.1.3` of the source repository and copy `typst.toml`, `README.md`, `LICENSE`, `LICENSES`, `typst` and `tables`
+into `typst/packages/local/cgrade/0.1.3` under your
 [Typst data directory](https://github.com/typst/packages#local-packages):
 
 | System | Data directory |
@@ -74,8 +73,9 @@ extract its contents into `typst/packages/local/cgrade/0.1.3` under your
 #import "@local/cgrade:0.1.3": *
 ```
 
-The archive includes its manifest, tables, source, and licenses. CI compiles
-an example against a fresh installation of the actual archive with Typst 0.15.
+Those files are the package: its manifest, tables, source, and licenses. CI packs them with
+`scripts/package-typst.py` and compiles an example against a fresh installation of that archive with Typst 0.15;
+the archive is not a release file.
 For the Typst web app, upload the extracted files and import the entrypoint
 listed in `typst.toml` by its relative path.
 

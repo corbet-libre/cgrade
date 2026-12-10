@@ -10,7 +10,7 @@ import sys
 import tarfile
 import tempfile
 
-REPOSITORY = "corbet-foss/cgrade"
+REPOSITORY = "corbet-libre/cgrade"
 LIMIT = 128 * 1024 * 1024
 
 

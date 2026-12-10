@@ -1,9 +1,9 @@
 schema = 1
 
 [github]
-repository = "corbet-foss/cgrade"
+repository = "corbet-libre/cgrade"
 workflow = "ccid.yml"
-workflow_sha256 = "aeaa1607da5ab26fe8562661c3855778333cba4c7e2477e78edc2a1cc4e4b7a1"
+workflow_sha256 = "58ec5c5fe4ac252aba521c6e8a97e0fde64091aa4231d7e1a52fe2124188d614"
 checks = ["rust"]
 platform = "linux-x86_64"
 secret_free = true

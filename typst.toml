@@ -5,5 +5,5 @@ entrypoint = "typst/grade.typ"
 authors = ["Julian Y. Richard Corbet"]
 license = "LGPL-3.0-only WITH LGPL-3.0-linking-exception"
 description = "Deterministic school grades across scales: grading tables plus the modified Bavarian formula for foreign-to-German conversion. Mirrors the cgrade Rust crate release line."
-repository = "https://github.com/corbet-foss/cgrade"
+repository = "https://git.corbet.ch/corbet-libre/cgrade"
 exclude = [".git", ".github", ".crow", "target", "dist", "js", "py", "tests", "scripts"]
