@@ -94,7 +94,7 @@ const { toDe } = require('@corbet-labs/cgrade');
 ```
 
 Python 3.10+ packages are available on [PyPI](https://pypi.org/project/cgrade/).
-See the [installation guide](https://github.com/corbet-foss/cgrade/blob/main/docs/installation.md)
+See the [installation guide](https://git.corbet.ch/corbet-libre/cgrade/src/branch/main/docs/installation.md)
 for CLI commands and other distribution options.
 JSR publication and Typst availability are listed there explicitly.
 
@@ -158,7 +158,7 @@ assert format_grade(6.0, 1) == "6.0"
 
 Typst uses kebab-case (`to-de`, `from-de`, `available-scales`, …) from the `grade.typ` entrypoint.
 
-Scale IDs are lowercase; lookups accept mixed-case input. Unknown systems, out-of-range grades, and degenerate scales return `null`/`None`/`none`. Scale bounds come from the KMK Beschluss, anabin, the HSG conversion table, and notenberechner.ch; see [the tables](https://github.com/corbet-foss/cgrade/tree/main/tables).
+Scale IDs are lowercase; lookups accept mixed-case input. Unknown systems, out-of-range grades, and degenerate scales return `null`/`None`/`none`. Scale bounds come from the KMK Beschluss, anabin, the HSG conversion table, and notenberechner.ch; see [the tables](https://git.corbet.ch/corbet-libre/cgrade/src/branch/main/tables).
 
 ## Scope: data only
 
@@ -168,36 +168,39 @@ This library computes numbers, never words. There are no grade labels ("gut", "p
 
 | Library | Responsibility |
 | --- | --- |
-| [cletter](https://github.com/corbet-foss/cletter) | Compose the correspondence helpers |
-| [cgreet](https://github.com/corbet-foss/cgreet) | German salutations and titles |
-| [cfarewell](https://github.com/corbet-foss/cfarewell) | Locale-specific closings |
-| [cdate](https://github.com/corbet-foss/cdate) | Calendar-date formatting |
-| [cink](https://github.com/corbet-foss/cink) | Handwritten signature images |
-| [cgrade](https://github.com/corbet-foss/cgrade) | School grades and the Bavarian formula |
+| [cletter](https://git.corbet.ch/corbet-libre/cletter) | Compose the correspondence helpers |
+| [cnice](https://git.corbet.ch/corbet-libre/cnice) | Formulaic salutations and valedictions for every covered locale (`cnice.greet` + `cnice.farewell`) |
+| [cgreet](https://git.corbet.ch/corbet-libre/cgreet) | German salutations and titles. Superseded by cnice; new development continues as `cnice.greet` |
+| [cfarewell](https://git.corbet.ch/corbet-libre/cfarewell) | Locale-specific closings. Superseded by cnice; new development continues as `cnice.farewell` |
+| [cdate](https://git.corbet.ch/corbet-libre/cdate) | Calendar-date formatting |
+| [cink](https://git.corbet.ch/corbet-libre/cink) | Handwritten signature images |
+| [cgrade](https://git.corbet.ch/corbet-libre/cgrade) | School grades and the Bavarian formula |
+| [cnumber](https://git.corbet.ch/corbet-libre/cnumber) | Number and money formatting |
+| [cbcp](https://git.corbet.ch/corbet-libre/cbcp) | BCP 47 locale IDs and vendor code mapping |
 
 ## Development
 
-Behavior is defined by [the grade tables](https://github.com/corbet-foss/cgrade/tree/main/tables)
-and [shared conformance vectors](https://github.com/corbet-foss/cgrade/tree/main/tests/vectors).
+Behavior is defined by [the grade tables](https://git.corbet.ch/corbet-libre/cgrade/src/branch/main/tables)
+and [shared conformance vectors](https://git.corbet.ch/corbet-libre/cgrade/src/branch/main/tests/vectors).
 Rust, JavaScript, and Python run the same vectors. Selected CI checks exercise
 installed JavaScript tarballs, Python wheels and command-line entrypoints, and
 Typst packages. Release validation records the actual runtime and platform;
 Linux results do not establish native Windows or macOS coverage.
 All five Rust crates forbid unsafe code in their own source.
 
-See [the release guide](https://github.com/corbet-foss/cgrade/blob/main/docs/releasing.md)
+See [the release guide](https://git.corbet.ch/corbet-libre/cgrade/src/branch/main/docs/releasing.md)
 for generation, verification, and publication commands.
 
 ## License
 
 Copyright 2026 Julian Y. Richard Corbet. The 0.1.3 release line is licensed
-under [LGPL-3.0-only](https://github.com/corbet-foss/cgrade/blob/main/LICENSES/LGPL-3.0-only.txt)
-[WITH LGPL-3.0-linking-exception](https://github.com/corbet-foss/cgrade/blob/main/LICENSES/LGPL-3.0-linking-exception.txt),
-with the incorporated [GPL version 3](https://github.com/corbet-foss/cgrade/blob/main/LICENSES/GPL-3.0-only.txt).
+under [LGPL-3.0-only](https://git.corbet.ch/corbet-libre/cgrade/src/branch/main/LICENSES/LGPL-3.0-only.txt)
+[WITH LGPL-3.0-linking-exception](https://git.corbet.ch/corbet-libre/cgrade/src/branch/main/LICENSES/LGPL-3.0-linking-exception.txt),
+with the incorporated [GPL version 3](https://git.corbet.ch/corbet-libre/cgrade/src/branch/main/LICENSES/GPL-3.0-only.txt).
 Combined works may link statically or dynamically without relinking duties;
 library modifications stay LGPL. Applications can use a different license
 subject to the LGPL's conditions.
 This is the first release line; 0.1.3 is published to registries.
 
-See the [licensing notes](https://github.com/corbet-foss/cgrade/blob/main/LICENSE.md) for distribution conditions and retained notices.
+See the [licensing notes](https://git.corbet.ch/corbet-libre/cgrade/src/branch/main/LICENSE.md) for distribution conditions and retained notices.
 Contributions are subject to the [Contributor License Agreement](CLA.md).
